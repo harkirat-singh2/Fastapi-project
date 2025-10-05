@@ -1,0 +1,32 @@
+{
+    "P001": {
+        "name": "Rahul",
+        "city": "Delhi",
+        "age": 12,
+        "gender": "male",
+        "height": 3.2,
+        "weight": 80.0,
+        "bmi": 7.81,
+        "verdict": "Underweight"
+    },
+    "P002": {
+        "name": "Piya",
+        "city": "DElhi",
+        "age": 1,
+        "gender": "male",
+        "height": 7.5,
+        "weight": 80.0,
+        "bmi": 1.42,
+        "verdict": "Underweight"
+    },
+    "P003": {
+        "name": "Myank",
+        "city": "Gurgaon",
+        "age": 34,
+        "gender": "male",
+        "height": 7.5,
+        "weight": 92.0,
+        "bmi": 1.64,
+        "verdict": "Underweight"
+    }
+}
